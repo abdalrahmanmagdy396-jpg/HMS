@@ -1,0 +1,14 @@
+F:\SE Project\Hotel Management System\Hotel Management System\bin\Release\Hotel Management System.exe.config
+F:\SE Project\Hotel Management System\Hotel Management System\bin\Release\Hotel Management System.exe
+F:\SE Project\Hotel Management System\Hotel Management System\bin\Release\Hotel Management System.pdb
+F:\SE Project\Hotel Management System\Hotel Management System\obj\Release\Hotel Management System.csproj.AssemblyReference.cache
+F:\SE Project\Hotel Management System\Hotel Management System\obj\Release\Hotel_Management_System.LoginForm.resources
+F:\SE Project\Hotel Management System\Hotel Management System\obj\Release\Hotel_Management_System.MainForm.resources
+F:\SE Project\Hotel Management System\Hotel Management System\obj\Release\Hotel_Management_System.Properties.Resources.resources
+F:\SE Project\Hotel Management System\Hotel Management System\obj\Release\Hotel_Management_System.SplashScreen.resources
+F:\SE Project\Hotel Management System\Hotel Management System\obj\Release\Hotel Management System.csproj.GenerateResource.cache
+F:\SE Project\Hotel Management System\Hotel Management System\obj\Release\Hotel Management System.csproj.CoreCompileInputs.cache
+F:\SE Project\Hotel Management System\Hotel Management System\obj\Release\Hotel Management System.exe
+F:\SE Project\Hotel Management System\Hotel Management System\obj\Release\Hotel Management System.pdb
+F:\SE Project\Hotel Management System\Hotel Management System\bin\Release\HMSDB.mdf
+F:\SE Project\Hotel Management System\Hotel Management System\bin\Release\HMSDB_log.ldf

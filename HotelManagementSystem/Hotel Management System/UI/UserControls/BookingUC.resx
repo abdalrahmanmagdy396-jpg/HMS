@@ -1,0 +1,298 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BookingUC_CustomerID_label.BaseStylesheet" xml:space="preserve">
+    <value>#bunifu-label { padding: 0px; font-family: 'Showcard Gothic'; font-size: 12pt; width: 100%; height: 100%; font-style: normal; font-weight: normal; text-decoration: none; color: rgb(255, 255, 255); text-align: left; }</value>
+  </data>
+  <data name="BookingUC_CustomerFullN_label.BaseStylesheet" xml:space="preserve">
+    <value>#bunifu-label { padding: 0px; font-family: 'Showcard Gothic'; font-size: 12pt; width: 100%; height: 100%; font-style: normal; font-weight: normal; text-decoration: none; color: rgb(255, 255, 255); text-align: left; }</value>
+  </data>
+  <data name="BookingUC_CustomerAge_label.BaseStylesheet" xml:space="preserve">
+    <value>#bunifu-label { padding: 0px; font-family: 'Showcard Gothic'; font-size: 12pt; width: 100%; height: 100%; font-style: normal; font-weight: normal; text-decoration: none; color: rgb(255, 255, 255); text-align: left; }</value>
+  </data>
+  <data name="BookingUC_CustomerPhone_label.BaseStylesheet" xml:space="preserve">
+    <value>#bunifu-label { padding: 0px; font-family: 'Showcard Gothic'; font-size: 12pt; width: 100%; height: 100%; font-style: normal; font-weight: normal; text-decoration: none; color: rgb(255, 255, 255); text-align: left; }</value>
+  </data>
+  <data name="BookingUC_CustomerAddress_label.BaseStylesheet" xml:space="preserve">
+    <value>#bunifu-label { padding: 0px; font-family: 'Showcard Gothic'; font-size: 12pt; width: 100%; height: 100%; font-style: normal; font-weight: normal; text-decoration: none; color: rgb(255, 255, 255); text-align: left; }</value>
+  </data>
+  <data name="BookingUC_visaCardTest_label.BaseStylesheet" xml:space="preserve">
+    <value>#bunifu-label { padding: 0px; font-family: 'Showcard Gothic'; font-size: 12pt; width: 100%; height: 100%; font-style: normal; font-weight: normal; text-decoration: none; color: rgb(255, 255, 255); text-align: left; }</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="BookingUC_CID_txt.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAPIAAAAkCAYAAACzD2eWAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAChSURBVHhe7dPBCcMwAARBPfR1z8GfFJkyXIBjrCq0zMDB
+        NbDjOL6/MT63me251fBzgH2toIUMWxMyBAgZAoQMAUKGACFDgJAhQMgQIGQIEDIECBkChAwBQoYAIUOA
+        kCFAyBAgZAgQMgQIGQKEDAFChgAhQ4CQIUDIECBkCBAyBAgZAoQMAUKGACFDgJAhQMgQIGQIeEOe87xW
+        0Wa24+Y8rz+6IEHtW2D12gAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="BookingUC_CustomerFullN_txt.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAPIAAAAkCAYAAACzD2eWAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAChSURBVHhe7dPBCcMwAARBPfR1z8GfFJkyXIBjrCq0zMDB
+        NbDjOL6/MT63me251fBzgH2toIUMWxMyBAgZAoQMAUKGACFDgJAhQMgQIGQIEDIECBkChAwBQoYAIUOA
+        kCFAyBAgZAgQMgQIGQKEDAFChgAhQ4CQIUDIECBkCBAyBAgZAoQMAUKGACFDgJAhQMgQIGQIeEOe87xW
+        0Wa24+Y8rz+6IEHtW2D12gAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="BookingUC_CAge_txt.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAPIAAAAkCAYAAACzD2eWAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAChSURBVHhe7dPBCcMwAARBPfR1z8GfFJkyXIBjrCq0zMDB
+        NbDjOL6/MT63me251fBzgH2toIUMWxMyBAgZAoQMAUKGACFDgJAhQMgQIGQIEDIECBkChAwBQoYAIUOA
+        kCFAyBAgZAgQMgQIGQKEDAFChgAhQ4CQIUDIECBkCBAyBAgZAoQMAUKGACFDgJAhQMgQIGQIeEOe87xW
+        0Wa24+Y8rz+6IEHtW2D12gAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="BookingUC_CPhone_txt.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAPIAAAAkCAYAAACzD2eWAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAChSURBVHhe7dPBCcMwAARBPfR1z8GfFJkyXIBjrCq0zMDB
+        NbDjOL6/MT63me251fBzgH2toIUMWxMyBAgZAoQMAUKGACFDgJAhQMgQIGQIEDIECBkChAwBQoYAIUOA
+        kCFAyBAgZAgQMgQIGQKEDAFChgAhQ4CQIUDIECBkCBAyBAgZAoQMAUKGACFDgJAhQMgQIGQIeEOe87xW
+        0Wa24+Y8rz+6IEHtW2D12gAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="BookingUC_CAddress_txt.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAPIAAAAkCAYAAACzD2eWAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAChSURBVHhe7dPBCcMwAARBPfR1z8GfFJkyXIBjrCq0zMDB
+        NbDjOL6/MT63me251fBzgH2toIUMWxMyBAgZAoQMAUKGACFDgJAhQMgQIGQIEDIECBkChAwBQoYAIUOA
+        kCFAyBAgZAgQMgQIGQKEDAFChgAhQ4CQIUDIECBkCBAyBAgZAoQMAUKGACFDgJAhQMgQIGQIeEOe87xW
+        0Wa24+Y8rz+6IEHtW2D12gAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="BookingUC_guestInfo.BaseStylesheet" xml:space="preserve">
+    <value>#bunifu-label { padding: 0px; font-family: 'Showcard Gothic'; font-size: 12pt; width: 100%; height: 100%; font-style: normal; font-weight: normal; text-decoration: none; color: rgb(255, 255, 255); text-align: left; }</value>
+  </data>
+  <data name="BookingUC_roomN_lbl.BaseStylesheet" xml:space="preserve">
+    <value>#bunifu-label { padding: 0px; font-family: 'Showcard Gothic'; font-size: 12pt; width: 100%; height: 100%; font-style: normal; font-weight: normal; text-decoration: none; color: rgb(255, 255, 255); text-align: left; }</value>
+  </data>
+  <data name="BookingUC_roomN_txt.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAOIAAAAkCAYAAACUoeZ+AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAChSURBVHhe7dOxDcMwAANBFWq9c+AmQ2YMD+AY1hD64g4g
+        wAV+HMf3N8bnNrM9Ww0+B9hnBSlE2EqIECBECBAiBAgRAoQIAUKEACFCgBAhQIgQIEQIECIECBEChAgB
+        QoQAIUKAECFAiBAgRAgQIgQIEQKECAFChAAhQoAQIUCIECBECBAiBAgRAoQIAUKEACFCgBAh4A1xzvNa
+        RZrZjs15Xn9ps5oG5/lkWgAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="BookingUC_CustomerID_lbl.BaseStylesheet" xml:space="preserve">
+    <value>#bunifu-label { padding: 0px; font-family: 'Showcard Gothic'; font-size: 12pt; width: 100%; height: 100%; font-style: normal; font-weight: normal; text-decoration: none; color: rgb(255, 255, 255); text-align: left; }</value>
+  </data>
+  <data name="BookingUC_CustomerID_txt.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAOIAAAAkCAYAAACUoeZ+AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAChSURBVHhe7dOxDcMwAANBFWq9c+AmQ2YMD+AY1hD64g4g
+        wAV+HMf3N8bnNrM9Ww0+B9hnBSlE2EqIECBECBAiBAgRAoQIAUKEACFCgBAhQIgQIEQIECIECBEChAgB
+        QoQAIUKAECFAiBAgRAgQIgQIEQKECAFChAAhQoAQIUCIECBECBAiBAgRAoQIAUKEACFCgBAh4A1xzvNa
+        RZrZjs15Xn9ps5oG5/lkWgAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="BookingUC_BookingInfo_lbl.BaseStylesheet" xml:space="preserve">
+    <value>#bunifu-label { padding: 0px; font-family: 'Showcard Gothic'; font-size: 12pt; width: 100%; height: 100%; font-style: normal; font-weight: normal; text-decoration: none; color: rgb(255, 255, 255); text-align: left; }</value>
+  </data>
+  <data name="BookingUC_roomInfo_lbl.BaseStylesheet" xml:space="preserve">
+    <value>#bunifu-label { padding: 0px; font-family: 'Showcard Gothic'; font-size: 12pt; width: 100%; height: 100%; font-style: normal; font-weight: normal; text-decoration: none; color: rgb(255, 255, 255); text-align: left; }</value>
+  </data>
+  <data name="BookingUC_checkin_lbl.BaseStylesheet" xml:space="preserve">
+    <value>#bunifu-label { padding: 0px; font-family: 'Showcard Gothic'; font-size: 12pt; width: 100%; height: 100%; font-style: normal; font-weight: normal; text-decoration: none; color: rgb(255, 255, 255); text-align: left; }</value>
+  </data>
+  <data name="BookingUC_checkout_lbl.BaseStylesheet" xml:space="preserve">
+    <value>#bunifu-label { padding: 0px; font-family: 'Showcard Gothic'; font-size: 12pt; width: 100%; height: 100%; font-style: normal; font-weight: normal; text-decoration: none; color: rgb(255, 255, 255); text-align: left; }</value>
+  </data>
+  <data name="BookingUC_totalcost_lbl.BaseStylesheet" xml:space="preserve">
+    <value>#bunifu-label { padding: 0px; font-family: 'Showcard Gothic'; font-size: 12pt; width: 100%; height: 100%; font-style: normal; font-weight: normal; text-decoration: none; color: rgb(255, 255, 255); text-align: left; }</value>
+  </data>
+  <data name="BookingUC_Reserve_btn.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAOgAAAAxCAYAAADQmOWfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAOJSURBVHhe7d2vU+NAHIZxJBKJRCJPIpFIJBJZiUTiKiuR
+        J5FIJBJZWYlE3n9A73nTb6fXOaAF2iRTns/MNt00DRV52fzYbPY2ZTqdHr2+vl4xvWF6S3lMoS7trPl2
+        nm2earb9ZOC4YtGt/JD6UWPKM2VU9QHT05RaVNpJ8+28tvls+yPKpEren9Si7akflP8ak/woyq/6SBLI
+        xDH5uKI8UZ6pn9dH25Mg8sfuKdl1tXWU1kBWcviX3DxtLTesfEgZt/KfQNpB5OeEMj9e3a/Z38OKDljh
+        PdPrmiXpG8jTIEElU4c162tYQZrmrMhWU9ogcpXWNLu8Xzt/U+HMLq0ngKQt+KcB/FzG+EJ2a5PuflzP
+        kXYUGTusrB3VrNX4Qo453a2VWkDempNHZG71iSMWHLKgJ4SkFpG7C8pdVd9GMHOdc1xVSS0iex/vua5c
+        QNLWkL2cNErvvP93dRPMBLSqkjpABtN/96qqC8z0korUMTKYs7rpu7toRZnRXDStqqQOkcXfBPSyqs0M
+        z9xKPUEWlw83qeTA1E4JUg9k95ZM/sk0ldy3NqnPJPUAmXygnCWg17wZ1nxJPUAmc7P3KG/ePq0rqTM0
+        nLPjUF7uKBc1X1IPkMnZlRVeHL5E6hkymV5FzwloLoquf6uLpFaQy+nsRVLvNNmkBX1h+r2xUSRt3Dyg
+        Gbez/cF1Jb0rjWYazwTUW8ykniGTs3uzeclzVAY1X1IPkMkzykOSmkc33NR8ST2QRjONZwLaPGel5kvq
+        ATK5uOWMSnrOHzQVSZ0jk4urK0tpldQp8rg8gALhdDwiqSfI4/J5ISq5QTRd/uywIHWospjxwZYHUGDm
+        7P4zSZ15N4eV3Ax9Ysd5qQOVwff3ZPnAY1GpI2k5KR8PnsACs7FQJLWGxjFd+/KUs48foMQCPnpQahFZ
+        +9wjCBPO+oKdF6QtImM57nxg+rlRTfhS01nXkErbUeH8eichvpiTRhmzyDO70gal4asG8Hs9+FhBc18a
+        UwcWkzZg45liRU3aKaO8r9mSPoHs7FNuyNH6J4TWlZWz4vRyyIXU69TrI0krkJvc35nspJ/t9rLDytOa
+        DvPHMqXuM0WlN5CNXA1Jozah3FJvr697/hglz3UZU14oORt1TjmleA1VP0q2+dr2c2I1wwilAUswc1jY
+        bR74AQnrJT/mnvKYH0Zd+jEqjNn2k4EBszZwjLm39xchtaT35nOVagAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="BookingUC_Reserve_btn.IdleIconLeftImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAS
+        dAAAEnQB3mYfeAAAA5pJREFUWEetljmrFEEUhee5i4r7lrmC2z8wMHDXzC3QTFAEE80F8WGsv0ZRDFVQ
+        EBP3fVcQQQMjEfR83fe0NfWqZ/oxHvi6tlt1b1VXdVevRWORzgmQ67popP5TIj0o3gbkkdsGaaT+Npgp
+        3oh9AXnqEDbMpkTX/hNEpQdGy8RLsSAgTx2yTUld+9tfn6hYKhaKTYKoFwXkqaNtuWCwErQN64+PCc7X
+        iXvinXgmPohvYn5AnroXgtkMApu2/oyND3zhs9FNcUnME0S8WbwSXkLyk12BvD9jMjY+8IXPSizJU7Gy
+        KtWaIVi2dBNRh7rsgUH9Eb7wie8q6ifCAdjwsPgUkEfTI2VZmUkKdcg2pf4eG1/4xHf1IBqWEKUz5Oj4
+        +KBpkZ4Xp8TpgDx1yDYo75+eEnw2ATwX+TsmysUBeb/nJWKtWC3WBKuijjbblfoztvcIPqsAMPgiPop8
+        l7N5IC2zi7F7LB5G6rbXkU/t0/5AX3zhE9+tK5DCZmEWzJBlnCVYgS2RUqbes8U+HwOKK8CD84kBSveA
+        5brZ4oy4LZi5uSWopx2VxkCuxxc++wKoCpI/yca7eqf4Kji/R8V6QR9SytTTvkMg+qXjgL+AfT5dKK3A
+        1Eg5Rr9E21/N5UMCO1JE/9TWYxdXIA/AHXlf38W2qlTPjKNGu2dF2Su1XfwQG6rSfwjgmrhYZ/u+Zqmw
+        ZbZuHxf0QwTiS4nHHBqADTcKLhTVcZEcXCpsXY+jY4Lv/n3Bxvws/OPxKx0agA2Piyt1tqlDOAV/9Y6I
+        c3W2d0O8Fz/FH7FboDTQoQEgdyBF6QDIAe0RbLwDVanWCnFCbK1K/8boHIA7MMBJwccF2ekFsV/Q/lsQ
+        BKI9DdhYnQLwsrJ0LCFLyZJeF/zbEceRethLheRT4CCvCl4hcl2nABCbhs1zVrCZ2FRsLu9mtCtADtoO
+        2LRs3vwodg4AR5wAxHHiWCEfMwb0YOkSu51j62M46VeQD8ws+LDwgUEsNUvKrAF7Ur8CPlh8uDyBkQLw
+        u8s/semgyGX2Bna+Abm/1RoA1yOODmIwDI1nxk/GPyP2Q9vPiJ8Wol86DjhQfDVXsvxSimEu1/l3zO93
+        lN8xvppLKWKAy2KuIDqWKCe/kHAN40JC6gsJ7diV+gNj4wNf+GzEfe6O4PrE0vB+coiY1NeqR+JBpL7K
+        pXYlGBsfdwU+K3lZeD8sCVHybgaBDTBb50t2OdjhI/ZCb+wvaxzn4iVMVWQAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="BookingUC_Reserve_btn.OnIdleState.IconLeftImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAS
+        dAAAEnQB3mYfeAAAA5pJREFUWEetljmrFEEUhee5i4r7lrmC2z8wMHDXzC3QTFAEE80F8WGsv0ZRDFVQ
+        EBP3fVcQQQMjEfR83fe0NfWqZ/oxHvi6tlt1b1VXdVevRWORzgmQ67popP5TIj0o3gbkkdsGaaT+Npgp
+        3oh9AXnqEDbMpkTX/hNEpQdGy8RLsSAgTx2yTUld+9tfn6hYKhaKTYKoFwXkqaNtuWCwErQN64+PCc7X
+        iXvinXgmPohvYn5AnroXgtkMApu2/oyND3zhs9FNcUnME0S8WbwSXkLyk12BvD9jMjY+8IXPSizJU7Gy
+        KtWaIVi2dBNRh7rsgUH9Eb7wie8q6ifCAdjwsPgUkEfTI2VZmUkKdcg2pf4eG1/4xHf1IBqWEKUz5Oj4
+        +KBpkZ4Xp8TpgDx1yDYo75+eEnw2ATwX+TsmysUBeb/nJWKtWC3WBKuijjbblfoztvcIPqsAMPgiPop8
+        l7N5IC2zi7F7LB5G6rbXkU/t0/5AX3zhE9+tK5DCZmEWzJBlnCVYgS2RUqbes8U+HwOKK8CD84kBSveA
+        5brZ4oy4LZi5uSWopx2VxkCuxxc++wKoCpI/yca7eqf4Kji/R8V6QR9SytTTvkMg+qXjgL+AfT5dKK3A
+        1Eg5Rr9E21/N5UMCO1JE/9TWYxdXIA/AHXlf38W2qlTPjKNGu2dF2Su1XfwQG6rSfwjgmrhYZ/u+Zqmw
+        ZbZuHxf0QwTiS4nHHBqADTcKLhTVcZEcXCpsXY+jY4Lv/n3Bxvws/OPxKx0agA2Piyt1tqlDOAV/9Y6I
+        c3W2d0O8Fz/FH7FboDTQoQEgdyBF6QDIAe0RbLwDVanWCnFCbK1K/8boHIA7MMBJwccF2ekFsV/Q/lsQ
+        BKI9DdhYnQLwsrJ0LCFLyZJeF/zbEceRethLheRT4CCvCl4hcl2nABCbhs1zVrCZ2FRsLu9mtCtADtoO
+        2LRs3vwodg4AR5wAxHHiWCEfMwb0YOkSu51j62M46VeQD8ws+LDwgUEsNUvKrAF7Ur8CPlh8uDyBkQLw
+        u8s/semgyGX2Bna+Abm/1RoA1yOODmIwDI1nxk/GPyP2Q9vPiJ8Wol86DjhQfDVXsvxSimEu1/l3zO93
+        lN8xvppLKWKAy2KuIDqWKCe/kHAN40JC6gsJ7diV+gNj4wNf+GzEfe6O4PrE0vB+coiY1NeqR+JBpL7K
+        pXYlGBsfdwU+K3lZeD8sCVHybgaBDTBb50t2OdjhI/ZCb+wvaxzn4iVMVWQAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="BookingUC_totalCost_txt.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAOIAAAAkCAYAAACUoeZ+AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAChSURBVHhe7dOxDcMwAANBFWq9c+AmQ2YMD+AY1hD64g4g
+        wAV+HMf3N8bnNrM9Ww0+B9hnBSlE2EqIECBECBAiBAgRAoQIAUKEACFCgBAhQIgQIEQIECIECBEChAgB
+        QoQAIUKAECFAiBAgRAgQIgQIEQKECAFChAAhQoAQIUCIECBECBAiBAgRAoQIAUKEACFCgBAh4A1xzvNa
+        RZrZjs15Xn9ps5oG5/lkWgAAAABJRU5ErkJggg==
+</value>
+  </data>
+</root>
